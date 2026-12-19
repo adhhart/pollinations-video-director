@@ -1,0 +1,36 @@
+{
+ "prompt": "a lighthouse keeper discovers a glowing whale at dawn, cinematic",
+ "started": 1797712725.254484,
+ "fixes": [
+  {
+   "problems": [
+    "narration too quiet (mean -23.7 dB)"
+   ],
+   "fix": "shortened captions, fontsize 34->28, loudnorm to -16 LUFS, re-rendered"
+  }
+ ],
+ "shots": [
+  {
+   "image_prompt": "Cinematic dawn, widescreen 2.39:1, consistent moody coastal palette; a lone lighthouse keeper in oil-stained coat stands on wet stone steps, fog and first sunrise rays cutting through mist, a faint supernatural glow reflecting on lighthouse glass, realistic cinematic lighting, film grain, soft volumetric light, shallow depth of field",
+   "narration": "At dawn, the sea begins to whisper something impossible.",
+   "caption": "Dawn\u2019s first glow",
+   "image": "examples/lighthouse/shot0.png",
+   "audio": "examples/lighthouse/shot0.mp3"
+  },
+  {
+   "image_prompt": "Same cinematic style and color grading; close-mid shot from pier perspective: the lighthouse keeper grips binoculars, eyes wide; below, a luminous whale beneath rippling water emits bioluminescent light, misty spray illuminated in cyan-gold, distant waves glowing, lighthouse looming in background, realistic water reflections, dramatic rim light, high detail",
+   "narration": "A glowing whale surfaces, light spilling across the black-blue water.",
+   "caption": "A luminous visitor",
+   "image": "examples/lighthouse/shot1.png",
+   "audio": "examples/lighthouse/shot1.mp3"
+  },
+  {
+   "image_prompt": "Same consistent visual style; heroic wide shot: the whale swims toward the lighthouse beam as it sweeps across the sea, beam catching drifting mist and spray; lighthouse keeper silhouetted against pulsing glow, seagulls circling, cinematic scale, realistic physics in waves, long exposure feel without blur, strong contrast, film grain",
+   "narration": "The beam meets the whale\u2019s light\u2014dawn turns magical.",
+   "caption": "Light in the surf",
+   "image": "examples/lighthouse/shot2.png",
+   "audio": "examples/lighthouse/shot2.mp3"
+  }
+ ],
+ "seconds": 43.9
+}

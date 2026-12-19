@@ -1,0 +1,36 @@
+{
+ "prompt": "how photosynthesis turns sunlight into sugar, friendly explainer for kids",
+ "started": 1797712769.2919605,
+ "fixes": [
+  {
+   "problems": [
+    "narration too quiet (mean -24.2 dB)"
+   ],
+   "fix": "shortened captions, fontsize 34->28, loudnorm to -16 LUFS, re-rendered"
+  }
+ ],
+ "shots": [
+  {
+   "image_prompt": "Bright, colorful educational animation style, friendly cartoon classroom garden scene at daytime. A smiling sunbeam hits a cheerful green leaf with simple glowing arrows. Include clear readable icon labels: SUN (yellow circle), LEAF (green shape), ARROWS (light). Clean background, thick outlines, flat shading, kid-friendly proportions, consistent character style.",
+   "narration": "Sunlight arrives! The leaf captures it with green chlorophyll.",
+   "caption": "Catch the sunlight!",
+   "image": "examples/photosynthesis/shot0.png",
+   "audio": "examples/photosynthesis/shot0.mp3"
+  },
+  {
+   "image_prompt": "Same style and characters. Inside the leaf, show a simplified \u201cchloroplast\u201d as a tiny green dome. Glowing light rays transform into energy sparkles. Add friendly icons: WATER (blue droplets) entering leaf, CARBON DIOXIDE (gray gas cloud) entering. Use big arrow flows and small bouncing sparkles. Bright, cheerful colors, simple shapes, no realistic details.",
+   "narration": "Water and carbon dioxide enter. Light energy turns into helpful cell power.",
+   "caption": "Make energy inside!",
+   "image": "examples/photosynthesis/shot1.png",
+   "audio": "examples/photosynthesis/shot1.mp3"
+  },
+  {
+   "image_prompt": "Same visual style. Show the leaf building sugar: draw a candy-like sugar molecule icon (hexagon ring) forming with sparkling lines. Include labeled arrows toward SUGAR (yellow sugar icon) and OXYGEN (small green bubbles floating out). In the background, a smiling plant grows taller with one new leaf. Clear, kid-friendly graphics and consistent palette.",
+   "narration": "Sugars are made for energy, and oxygen floats out as bubbles.",
+   "caption": "Sugar grows the plant!",
+   "image": "examples/photosynthesis/shot2.png",
+   "audio": "examples/photosynthesis/shot2.mp3"
+  }
+ ],
+ "seconds": 47.5
+}
