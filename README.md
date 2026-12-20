@@ -1,5 +1,7 @@
 # Video Director
 
+[![Made with pollinations.ai](https://raw.githubusercontent.com/pollinations/pollinations/main/packages/ui/src/brand/badge-made-with.svg)](https://pollinations.ai/?ref=badge)
+
 A Pollinations agent that turns a prompt into a finished video by
 writing code: it plans the shots, generates images and narration with
 Pollinations, edits and assembles everything in code (FFmpeg), checks
@@ -23,10 +25,30 @@ community publisher.
 npx skills add adhhart/pollinations-video-director
 ```
 
+## Sign-in and API key
+
+**Hosted agent:** sign in with your Pollinations account to use the
+hosted code agent. It runs with its own server-side Pollinations
+access through the hosted MCP servers, so you do **not** need to
+provide an API key to use it.
+
+**Self-hosted reference pipeline / skill bundle:** the operator
+running the code supplies their own key. Create or copy a key from
+the Pollinations dashboard at
+[enter.pollinations.ai](https://enter.pollinations.ai), then pass it
+only through the `POLLINATIONS_API_KEY` environment variable:
+
+```bash
+export POLLINATIONS_API_KEY="your-pollinations-api-key"
+```
+
+Never commit a key to git, paste it into an issue, or share it in
+chat. Revoke and replace it in the dashboard if it is ever exposed.
+
 ## Reference pipeline
 
 ```bash
-POLLINATIONS_API_KEY=sk_... python3 src/director.py \
+python3 src/director.py \
   "a lighthouse keeper discovers a glowing whale at dawn" \
   --out lighthouse.mp4 --work examples/lighthouse
 ```
